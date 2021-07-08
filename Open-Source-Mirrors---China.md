@@ -6,3 +6,7 @@
 [https://mirror.sjtu.edu.cn/](https://mirror.sjtu.edu.cn/)
 4. 中国科学技术大学开源软件镜像 (中国大陆高校访问量最大，收录最全的开源软件镜像)
 [https://mirrors.ustc.edu.cn/](https://mirrors.ustc.edu.cn/)
+5. Hongkong University
+[https://mirror-hk.koddos.net/](https://mirror-hk.koddos.net/)
+6. Japan
+[http://ftp.jaist.ac.jp/pub/](http://ftp.jaist.ac.jp/pub/)
